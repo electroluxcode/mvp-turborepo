@@ -1,14 +1,12 @@
 {
-  "name": "test",
+  "name": "turbopack-repro",
   "version": "3.0.0",
   "private": true,
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "next -H 0.0.0.0 -p 3007 --turbo",
     "build": "next build",
-    "start": "next start",
-    "install:clean": "rm -rf node_modules/ && rm -rf package-lock.json && rm -rf .next/ && npm install && npm run dev",
-    "analyze": "ANALYZE=true next build"
+    "start": "next start"
   },
   "dependencies": {
     "next": "15.5.9",
